@@ -551,19 +551,15 @@
     document.addEventListener("mouseup", function () { dot.classList.remove("is-down"); });
   }
 
-  // About page timeline: the rail fills and each role lights up as it passes 60% of the viewport
+  // About page timeline: each role card lights up as it passes 85% of the viewport
   var timeline = document.querySelector(".timeline");
   if (timeline) {
-    var fill = document.createElement("span");
-    fill.className = "timeline-fill";
-    fill.setAttribute("aria-hidden", "true");
-    timeline.appendChild(fill);
+    timeline.classList.add("is-live");
     var roles = timeline.querySelectorAll(".tl-item");
     var tlTicking = false;
     var paint = function () {
       tlTicking = false;
-      var line = window.innerHeight * .6, box = timeline.getBoundingClientRect();
-      fill.style.transform = "scaleY(" + Math.max(0, Math.min(1, (line - box.top) / box.height)).toFixed(4) + ")";
+      var line = window.innerHeight * .85;
       roles.forEach(function (li) { li.classList.toggle("is-active", li.getBoundingClientRect().top < line); });
     };
     window.addEventListener("scroll", function () {
