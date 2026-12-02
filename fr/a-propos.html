@@ -24,10 +24,10 @@
       <nav id="site-nav" class="site-nav" aria-label="Principal">
         <ul>
           <li><a href="index.html#realisations">Réalisations</a></li>
-          <li><a class="nav-about" href="a-propos.html" aria-current="page">À propos</a></li>
-          <li><a href="index.html#tarifs">Tarifs</a></li>
           <li><a href="index.html#processus">Fonctionnement</a></li>
+          <li><a href="index.html#tarifs">Tarifs</a></li>
           <li><a href="index.html#faq">FAQ</a></li>
+          <li><a class="nav-about" href="a-propos.html" aria-current="page">À propos</a></li>
           <li><a class="lang-switch" href="../about.html" lang="en" hreflang="en">EN</a></li>
           <li><a class="nav-cta" href="index.html#contact">Contact</a></li>
         </ul>
@@ -43,7 +43,7 @@
           <a href="index.html">Accueil</a> / <span aria-current="page">À propos</span>
         </nav>
         <h1 id="about-title" class="reveal">Bonjour, moi c’est Ian.</h1>
-        <div class="about-intro grid">
+        <div class="about-intro">
           <p class="lead reveal">Je crée pour le Web depuis 2017, et pour le gouvernement du Canada depuis 2019. <span class="dim">Aujourd’hui, à Services publics et Approvisionnement Canada, je transforme du contenu volumineux et du code vieillissant en interfaces claires, accessibles et bilingues, et j’offre le même soin aux petites entreprises d’Ottawa–Gatineau.</span></p>
           <dl class="case-meta reveal">
             <div><dt>Région</dt><dd>Région de la capitale nationale (RCN)</dd></div>
@@ -68,30 +68,7 @@
         </div>
         <div class="timeline">
           <ol class="tl-list">
-            <li class="tl-group">
-              <p class="tl-group-label caption"><span>Administrateur Web · mars 2021 – aujourd’hui</span></p>
-              <ol class="tl-list">
-            <li class="tl-item">
-              <div class="tl-year" aria-hidden="true">2026</div>
-              <div class="tl-card">
-                <p class="tl-meta caption"><span>Juil. 2026 – sept. 2026</span><abbr title="Services publics et Approvisionnement Canada">SPAC</abbr></p>
-                <h3>Développeur Web principal <span class="tl-acting">(par intérim)</span></h3>
-                <p>Direction et coordination d’une initiative Web d’envergure avec les développeurs, les clients et les intervenants, des maquettes approuvées jusqu’à la mise en production.</p>
-                <ul class="feature-list">
-                  <li>Coordination d’un projet de plus de 500 sous-tâches Jira et 1 600 fichiers sources : attribution et priorisation du travail, revue des livrables et respect des normes de qualité.</li>
-                  <li>Accompagnement des clients et des intervenants dans des revues de maquettes Figma itératives pour valider les besoins et livrer des interfaces prêtes pour la production.</li>
-                </ul>
-              </div>
-            </li>
-            <li class="tl-item">
-              <div class="tl-year" aria-hidden="true">2022</div>
-              <div class="tl-card">
-                <p class="tl-meta caption"><span>Nov. 2022 – mars 2023</span><abbr title="Services publics et Approvisionnement Canada">SPAC</abbr></p>
-                <h3>Graphiste <span class="tl-acting">(par intérim)</span></h3>
-                <p>Production de formulaires interactifs accessibles, de graphiques et de documents numériques internes.</p>
-              </div>
-            </li>
-            <li class="tl-item is-current">
+            <li class="tl-item tl-parent is-current">
               <div class="tl-year" aria-hidden="true">2021</div>
               <div class="tl-card">
                 <p class="tl-meta caption"><span>Mars 2021 – <span class="tl-now">aujourd’hui</span></span><abbr title="Services publics et Approvisionnement Canada">SPAC</abbr></p>
@@ -105,7 +82,27 @@
                   <li>Livraison de code prêt pour la production avec Git, Bitbucket, Jira, la revue par les pairs et les pratiques Agile.</li>
                 </ul>
               </div>
-            </li>
+              <ol class="tl-list tl-sub">
+                <li class="tl-item">
+                  <div class="tl-year" aria-hidden="true">2026</div>
+                  <div class="tl-card">
+                    <p class="tl-meta caption"><span>Juil. 2026 – sept. 2026</span><abbr title="Services publics et Approvisionnement Canada">SPAC</abbr></p>
+                    <h3>Développeur Web principal <span class="tl-acting">(par intérim)</span></h3>
+                    <p>Direction et coordination d’une initiative Web d’envergure avec les développeurs, les clients et les intervenants, des maquettes approuvées jusqu’à la mise en production.</p>
+                    <ul class="feature-list">
+                      <li>Coordination d’un projet de plus de 500 sous-tâches Jira et 1 600 fichiers sources : attribution et priorisation du travail, revue des livrables et respect des normes de qualité.</li>
+                      <li>Accompagnement des clients et des intervenants dans des revues de maquettes Figma itératives pour valider les besoins et livrer des interfaces prêtes pour la production.</li>
+                    </ul>
+                  </div>
+                </li>
+                <li class="tl-item">
+                  <div class="tl-year" aria-hidden="true">2022</div>
+                  <div class="tl-card">
+                    <p class="tl-meta caption"><span>Nov. 2022 – mars 2023</span><abbr title="Services publics et Approvisionnement Canada">SPAC</abbr></p>
+                    <h3>Graphiste <span class="tl-acting">(par intérim)</span></h3>
+                    <p>Production de formulaires interactifs accessibles, de graphiques et de documents numériques internes.</p>
+                  </div>
+                </li>
               </ol>
             </li>
             <li class="tl-item">
@@ -144,7 +141,7 @@
     <!-- Outils -->
     <section class="dark toolkit" id="outils" aria-labelledby="outils-title">
       <div class="container">
-        <div class="section-head grid reveal">
+        <div class="section-head section-head-center reveal">
           <p class="eyebrow caption">Outils</p>
           <h2 id="outils-title">Avec quoi <span class="dim">je travaille</span></h2>
         </div>
@@ -154,21 +151,13 @@
           <li><h3 class="caption">Qualité et méthodes</h3><ul><li>WCAG 2.1</li><li>Git</li><li>Bitbucket</li><li>Jira</li><li>Agile</li></ul></li>
           <li><h3 class="caption">Design</h3><ul><li>Figma</li><li>Photoshop</li><li>Illustrator</li><li>InDesign</li></ul></li>
         </ul>
-        <div class="toolkit-stage" aria-hidden="true">
-          <div class="toolkit-copy">
-            <p class="toolkit-word">Mes</p>
-            <p class="toolkit-word toolkit-word-dim">outils</p>
-            <p class="toolkit-caption">Les langages, cadriciels et outils de design qui m’accompagnent de Figma jusqu’à la mise en ligne.</p>
-          </div>
-          <div class="toolkit-globe"></div>
-        </div>
       </div>
     </section>
 
     <!-- Formation -->
     <section class="light" id="formation" aria-labelledby="formation-title">
       <div class="container">
-        <div class="section-head grid reveal">
+        <div class="section-head section-head-center reveal">
           <p class="eyebrow caption">Formation et certifications</p>
           <h2 id="formation-title">Formation <span class="dim">et titres</span></h2>
         </div>
@@ -204,7 +193,7 @@
     <!-- Projets -->
     <section class="dark" id="projets" aria-labelledby="projets-title">
       <div class="container">
-        <div class="section-head grid reveal">
+        <div class="section-head section-head-center reveal">
           <p class="eyebrow caption">Projets choisis</p>
           <h2 id="projets-title">Travail gouvernemental <span class="dim">et personnel</span></h2>
           <p>Des outils et des projets de modernisation tirés de mon travail de développeur. Pour les sites clients et les boutiques de démonstration, voyez <a href="index.html#realisations">mes réalisations</a>.</p>
