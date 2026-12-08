@@ -15,7 +15,7 @@ A static site in plain HTML, CSS and JavaScript, with no build step. Every page 
 
 | Page | English | French |
 | --- | --- | --- |
-| Home: services, work, pricing, process, FAQ, contact | `index.html` | `fr/index.html` |
+| Home: services, work, packages, process, FAQ, contact | `index.html` | `fr/index.html` |
 | About: experience timeline, toolkit, training, projects | `about.html` | `fr/a-propos.html` |
 | Case studies | `work/*.html` | `fr/realisations/*.html` |
 
